@@ -13,4 +13,5 @@ export enum Skill {
   ProjectManagement = 'skill.projectManagement',
   TimeSeries = 'skill.timeseries',
   DataEngineering = 'skill.dataEngineering',
+  Insurance = 'skill.insurance',
 }

@@ -7,7 +7,7 @@ export interface Experience {
   location: string;
   from: string;
   to: string;
-  technologies: Technology[];
+  technologies?: Technology[];
   skills?: Skill[];
   description: string;
   logo?: string;
@@ -128,5 +128,15 @@ export const EXPERIENCES: Experience[] = [
     ],
     description: 'experience.bachelor.description',
     logo: 'assets/logos/fhnw.svg',
+  },
+  {
+    title: 'experience.apprentice.title',
+    company: 'experience.apprentice.company',
+    location: 'experience.apprentice.location',
+    from: 'experience.apprentice.from',
+    to: 'experience.apprentice.to',
+    skills: [Skill.Insurance],
+    description: 'experience.apprentice.description',
+    logo: 'assets/logos/helvetia.png',
   },
 ];

@@ -80,7 +80,8 @@
     "research": "Research & Experimentation",
     "projectManagement": "Project Management",
     "timeseries": "Time Series",
-    "dataEngineering": "Data Engineering"
+    "dataEngineering": "Data Engineering",
+    "insurance":"Insurance Know-how"
   },
 
   "general": {
@@ -193,6 +194,13 @@
       "from": "September 2018",
       "to": "September 2021",
       "description": "Full-time Bachelor Programme with exchange semester in Spain."
+    },
+     "apprentice": {
+      "title": "Insurance Apprenticeship",
+      "location": "Helvetia Group AG · Basel, Switzerland",
+      "from": "September 2013",
+      "to": "September 2016",
+      "description": "3-year apprenticeship with Matura"
     }
   }
 }

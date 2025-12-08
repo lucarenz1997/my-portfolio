@@ -1,5 +1,5 @@
 {
- "photography": {
+  "photography": {
     "title": "Fotografie",
     "subtitle": "Einige Aufnahmen von Wanderungen, Roadtrips und Surf-Destinationen, die ich besucht habe.",
     "backToOverview": "Zur Übersicht",
@@ -79,7 +79,8 @@
     "projectManagement": "Projektmanagement",
     "teamwork": "Teamarbeit",
     "timeseries": "Zeitreihen / Time Series",
-    "dataEngineering": "Datenengineering"
+    "dataEngineering": "Datenengineering",
+    "insurance":"Verischerungen"
   },
   "general": {
     "showMore": "Mehr anzeigen",
@@ -192,6 +193,13 @@
       "from": "September 2018",
       "to": "September 2021",
       "description": "Vollzeit-Bachelorstudium mit Austauschsemester in Spanien."
+    },
+    "apprentice": {
+      "title": "Lehre als Versicherungskaufmann",
+      "location": "Helvetia Group AG · Basel, Schweiz",
+      "from": "September 2013",
+      "to": "September 2016",
+      "description": "3-jährige Lehre mit Matura"
     }
   }
 }
