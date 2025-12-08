@@ -11,11 +11,12 @@ export interface Project {
   github?: string;
   link?: string;
   icon?: string;
+  pdf?: string;
 }
 
 export const PROJECTS: Project[] = [
   {
-    name: 'Master Thesis - Outlier Detection using Machine Learning (TBD)',
+    name: 'Master Thesis - Outlier Detection using Machine Learning',
     description: 'projects.thesis.description',
     topic: ProjectTopic.DataScience,
     programmingLanguages: ['Python'],
@@ -23,6 +24,7 @@ export const PROJECTS: Project[] = [
     libraries: ['Pandas', 'scikit-learn'],
     platforms: ['DataBricks'],
     icon: 'analytics',
+    pdf: 'assets/documents/Master_Thesis.pdf',
   },
   {
     name: 'Natural Language Processing',

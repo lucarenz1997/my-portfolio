@@ -133,6 +133,7 @@
     }
   },
   "projects": {
+    "download": "Datei herunterladen",
     "toGithub": "Auf GitHub ansehen",
     "tech": {
       "programmingLanguages": "Programmiersprachen",

@@ -136,6 +136,7 @@
   },
   "projects": {
     "toGithub": "View on GitHub",
+    "download": "Download file",
     "tech": {
       "programmingLanguages": "Programming languages",
       "frameworks": "Frameworks",
