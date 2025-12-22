@@ -13,5 +13,7 @@ export class AboutSideCardComponent {
     instagram: string;
     youtube: string;
     email: string;
+    adobe: string;
+    pond5: string;
   };
 }

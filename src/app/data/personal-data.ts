@@ -62,5 +62,7 @@ export const PERSONAL_INFO = {
     instagram: 'https://www.instagram.com/_lucarenz/',
     youtube: 'https://www.youtube.com/@lucarenz-traveling',
     email: 'luca.renz@hotmail.com',
+    adobe: 'https://stock.adobe.com/de/contributor/213093732/Luca',
+    pond5: 'https://www.pond5.com/artist/Luca32364?ref=Luca32364',
   },
 };
